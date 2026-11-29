@@ -1,0 +1,29 @@
+==============================================================================
+RESULTADO DE CALIBRAÇÃO - SCHULZ S.A. (minuta gerada pelo MVP)
+==============================================================================
+Instrumento : Gabarito de furação  (código 703.1300)
+Fabricante  : Schulz
+Data        : 2026-11-20
+Técnico     : José A. Rosa Jr  (matrícula 16858-0)
+------------------------------------------------------------------------------
+Parâmetro             Nominal  Lim.Inf  Lim.Sup   Obtido     Erro  Status
+------------------------------------------------------------------------------
+PLANICIDADE_REF         0.000    0.000    0.050    0.010    0.010  APROVADO
+ENTRE CENTROS_REF       0.000    0.000    0.040    0.010    0.010  APROVADO
+62P_DIÂMETRO 1          6.075    6.065    6.085    6.078    0.003  APROVADO
+62P_POSIÇÃO 1           0.000    0.000    0.100    0.010    0.010  APROVADO
+62P_DIÂMETRO 2          6.075    6.065    6.085    6.078    0.003  APROVADO
+62P_POSIÇÃO 2           0.000    0.000    0.100    0.010    0.010  APROVADO
+13P_DIÂMETRO 1         16.964   16.954   16.974   16.967    0.003  APROVADO
+13P_POSIÇÃO 1           0.000    0.000    0.100    0.010    0.010  APROVADO
+13P_DIÂMETRO 2         16.964   16.954   16.974   16.967    0.003  APROVADO
+13P_POSIÇÃO 2           0.000    0.000    0.100    0.010    0.010  APROVADO
+106P_DIÂMETRO 1         6.345    6.335    6.355    6.348    0.003  APROVADO
+106P_POSIÇÃO 1          0.000    0.000    0.100    0.010    0.010  APROVADO
+106P_DIÂMETRO 2         6.345    6.335    6.355    6.348    0.003  APROVADO
+106P_POSIÇÃO 2          0.000    0.000    0.100    0.010    0.010  APROVADO
+------------------------------------------------------------------------------
+Resumo: 14 aprovada(s) / 0 reprovada(s)
+RESULTADO FINAL: APROVADO
+Valores em mm. Obtido = média das medições. Número do certificado a ser atribuído pela Schulz.
+Critério: APROVADO se (nominal + tol-) <= obtido <= (nominal + tol+). Regra a validar com a Schulz.
