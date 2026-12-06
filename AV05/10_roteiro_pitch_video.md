@@ -19,7 +19,7 @@ O roteiro do professor permite que a equipe escolha representantes para apresent
 
 | Integrante | Papel no pitch e no vídeo |
 |---|---|
-| Claudia Nogueira Gomes | Apresentadora: demonstração ao vivo do executável (abrir o programa, importar as planilhas, mostrar os dados no banco SQLite e emitir os certificados APROVADO e REPROVADO) e apresentação do repositório no GitHub, com o fechamento |
+| Claudia Nogueira Gomes | Apresentadora: apresentação do repositório no GitHub e demonstração ao vivo do executável (abrir o programa, importar as planilhas, mostrar os dados no banco SQLite e emitir os certificados APROVADO e REPROVADO) |
 | Marina Ramos Costa | Apresentadora: abertura e problema (slides 1 a 3), solução e arquitetura (slides 4 a 7), ganhos e próximos passos (slides 10 e 11) |
 | Marcos Paulo da Silva Agrello | [descrever a contribuição no projeto]. Não fala no vídeo |
 | Raiza Jacob | [descrever a contribuição no projeto]. Não fala no vídeo |
