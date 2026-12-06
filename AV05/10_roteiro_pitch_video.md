@@ -19,8 +19,8 @@ O roteiro do professor permite que a equipe escolha representantes para apresent
 
 | Integrante | Papel no pitch e no vídeo |
 |---|---|
-| Claudia Nogueira Gomes | Apresentadora: apresentação do repositório no GitHub e demonstração ao vivo do executável (abrir o programa, importar as planilhas, mostrar os dados no banco SQLite e emitir os certificados APROVADO e REPROVADO) |
-| Marina Ramos Costa | Apresentadora: abertura e problema (slides 1 a 3), solução e arquitetura (slides 4 a 7), ganhos e próximos passos (slides 10 e 11) |
+| Claudia Nogueira Gomes | Apresentadora: demonstração ao vivo do executável (abrir o programa, importar as planilhas, mostrar os dados no banco SQLite e emitir os certificados APROVADO e REPROVADO) e apresentação do repositório no GitHub |
+| Marina Ramos Costa | Apresentadora: abertura e problema (slides 1 a 3), solução e arquitetura (slides 4 a 7), ganhos e próximos passos (slides 10 e 11) e encerramento |
 | Marcos Paulo da Silva Agrello | [descrever a contribuição no projeto]. Não fala no vídeo |
 | Raiza Jacob | [descrever a contribuição no projeto]. Não fala no vídeo |
 
@@ -60,8 +60,8 @@ O roteiro do professor permite que a equipe escolha representantes para apresent
 | 4 | Claudia | Importar `03_Registro_sujo_703.1305.xlsx` e `04_Modelo_vazio.xlsx`, mostrar os avisos do saneamento e os dados limpos no banco `schulz_mvp.db`. |
 | 5 | Claudia | Importar `02_Registro_703.1300_aprovado.xlsx` e **emitir o certificado APROVADO** (14 aprovadas). |
 | 6 | Claudia | Importar `01_Registro_703.1208_reprovado.xlsx` e **emitir o certificado REPROVADO**: 8 aprovadas e 6 reprovadas; explicar as posições fora da faixa. |
-| 7 | Marina | Ganhos (slide 10) e próximos passos (slide 11). |
-| 8 | Claudia | Estrutura do projeto e repositório no GitHub (pastas AV01 a AV05 e README), agradecimento e encerramento. |
+| 7 | Claudia | Estrutura do projeto e repositório no GitHub (pastas AV01 a AV05 e README). |
+| 8 | Marina | Ganhos (slide 10), próximos passos (slide 11), agradecimento e encerramento. |
 
 ### Checklist de gravação
 - ☐ Apagar o `schulz_mvp.db` ao lado do `.exe`, para a demonstração começar do zero.
