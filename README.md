@@ -13,6 +13,7 @@ Automação da emissão de certificados de calibração do Laboratório de Metro
 | `AV02/` | Modelagem e banco de dados | `01_estrutura.md`, `02_dicionario.md`, `03_banco.sql` (tabelas `tecnico`, `equipamento`, `medicao`) e scripts de geração |
 | `AV03/` | MVP, parte 1 (POO + SQLite) | `04_classes.py`, `05_main.py`, `06_mvp_parte1.md` |
 | `AV04/` | MVP final e executável | `07_gerador_certificado.py`, `build_exe.bat`, `08_mvp_final_manual.md`, `testes/`, `planilhas_teste/`, `resultados_emitidos/` |
+| `AV05/` | Pitch técnico-comercial | `09_pitch_schulz.pdf` (slides) e `10_roteiro_pitch_video.md` (roteiro, divisão de papéis e link do vídeo) |
 
 ## Como executar o MVP final (AV 04)
 
@@ -44,3 +45,4 @@ Cada medição é **APROVADA** quando `valor_nominal + tolerancia_min <= valor_o
 - [AV02 — estrutura do banco](AV02/01_estrutura.md) e [dicionário de dados](AV02/02_dicionario.md)
 - [AV03 — documentação técnica do MVP, parte 1](AV03/06_mvp_parte1.md)
 - [AV04 — documentação final e manual do usuário](AV04/08_mvp_final_manual.md)
+- [AV05 — roteiro do pitch e do vídeo demonstrativo](AV05/10_roteiro_pitch_video.md)
