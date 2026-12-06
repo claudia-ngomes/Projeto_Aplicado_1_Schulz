@@ -9,14 +9,22 @@
 | Item | Informação |
 |---|---|
 | Nome da solução | CalibraCert Schulz |
-| Link do vídeo (YouTube, **Não Listado**) | https://youtu.be/BvgtBj8Ve0g — testado em janela anônima? ☑ |
+| Link do vídeo (YouTube, **Não Listado**) | https://youtu.be/BvgtBj8Ve0g — testado em janela anônima? ☐ |
 | Repositório GitHub final (AV 01 a AV 05) | https://github.com/claudia-ngomes/Projeto_Aplicado_1_Schulz |
-| Slides | `09_pitch_schulz.pdf`|
+| Slides | `09_pitch_schulz.pdf`, com o link do vídeo no slide 1 |
 
-### Divisão de papéis (sugestão — ajustar entre o grupo)
+### Divisão de papéis
+
+O roteiro do professor permite que a equipe escolha representantes para apresentar o pitch. Neste vídeo, as apresentadoras são Claudia e Marina.
 
 | Integrante | Papel no pitch e no vídeo |
 |---|---|
+| Claudia Nogueira Gomes | Apresentadora: demonstração ao vivo do executável (abrir o programa, importar as planilhas, mostrar os dados no banco SQLite e emitir os certificados APROVADO e REPROVADO) e apresentação do repositório no GitHub, com o fechamento |
+| Marina Ramos Costa | Apresentadora: abertura e problema (slides 1 a 3), solução e arquitetura (slides 4 a 7), ganhos e próximos passos (slides 10 e 11) |
+| Marcos Paulo da Silva Agrello | [descrever a contribuição no projeto]. Não fala no vídeo |
+| Raiza Jacob | [descrever a contribuição no projeto]. Não fala no vídeo |
+
+---|---|
 | Claudia Nogueira Gomes | Apresentadora 3: demonstração ao vivo do executável: abrir o programa, importar as planilhas, mostrar os dados no banco SQLite e emitir os certificados APROVADO e REPROVADO |
 | Marcos Paulo da Silva Agrello | Apresentador 2: estrutura do projeto e do repositório GitHub (AV 01 a AV 05) |
 | Marina Ramos Costa | Apresentadora 1: abertura e problema (slides 1 a 3) |
@@ -44,16 +52,16 @@
 
 ## 3. Roteiro do vídeo (5 a 10 minutos)
 
-| Tempo | Quem | Cena e fala resumida |
+| Parte | Quem | Cena e fala resumida |
 |---|---|---|
-| 0:00–1:00 | Marina | Abertura: apresentar a equipe, a Schulz e o problema. O Laboratório de Metrologia emite 600 a 700 certificados por mês, e o principal gargalo é a digitação manual de dados que o software da máquina não entrega. (slides 1 a 3) |
-| 1:00–2:00 | Marcos | Mostrar o repositório no GitHub: pastas AV01 a AV05 e o README. Dizer o que cada entrega trouxe: diagnóstico, banco, classes POO, executável e este pitch. |
-| 2:00–3:00 | Raiza | Solução e arquitetura em linguagem de negócio e de engenharia: fluxo planilha → saneamento → SQLite → certificado; regra "limite inferior ≤ obtido ≤ limite superior". (slides 4 a 7) |
-| 3:00–4:00 | Claudia | Abrir `Schulz_Calibracao.exe` com dois cliques, sem terminal nem IDE. Mostrar a janela. |
-| 4:00–6:00 | Claudia | Importar `03_Registro_sujo_703.1305.xlsx` e `04_Modelo_vazio.xlsx`. Mostrar os avisos do saneamento (modelo vazio ignorado, aba com erro descartada). Abrir o `schulz_mvp.db` (DB Browser for SQLite ou VS Code) e mostrar os dados limpos e o técnico único, sem duplicidade. |
-| 6:00–7:30 | Claudia | Importar `02_Registro_703.1300_aprovado.xlsx` e **emitir o certificado APROVADO** (14 aprovadas). |
-| 7:30–9:00 | Claudia | Importar `01_Registro_703.1208_reprovado.xlsx` e **emitir o certificado REPROVADO**: 8 aprovadas e 6 reprovadas; explicar as posições fora da faixa. Mostrar o HTML do certificado no navegador. |
-| 9:00–10:00 | Raiza | Ganhos (slide 10), roadmap (slide 11) e encerramento: agradecer à Schulz e à UniSENAI. |
+| 1 | Marina | Abertura: apresentar a equipe, a Schulz e o problema. O Laboratório de Metrologia emite 600 a 700 certificados por mês, e o principal gargalo é a digitação manual de dados que o software da máquina não entrega. (slides 1 a 3) |
+| 2 | Marina | Solução e arquitetura em linguagem de negócio e de engenharia: fluxo planilha → saneamento → SQLite → certificado; regra "limite inferior ≤ obtido ≤ limite superior". (slides 4 a 7) |
+| 3 | Claudia | Abrir `Schulz_Calibracao.exe` com dois cliques, sem terminal nem IDE. |
+| 4 | Claudia | Importar `03_Registro_sujo_703.1305.xlsx` e `04_Modelo_vazio.xlsx`, mostrar os avisos do saneamento e os dados limpos no banco `schulz_mvp.db`. |
+| 5 | Claudia | Importar `02_Registro_703.1300_aprovado.xlsx` e **emitir o certificado APROVADO** (14 aprovadas). |
+| 6 | Claudia | Importar `01_Registro_703.1208_reprovado.xlsx` e **emitir o certificado REPROVADO**: 8 aprovadas e 6 reprovadas; explicar as posições fora da faixa. |
+| 7 | Marina | Ganhos (slide 10) e próximos passos (slide 11). |
+| 8 | Claudia | Estrutura do projeto e repositório no GitHub (pastas AV01 a AV05 e README), agradecimento e encerramento. |
 
 ### Checklist de gravação
 - ☐ Apagar o `schulz_mvp.db` ao lado do `.exe`, para a demonstração começar do zero.
