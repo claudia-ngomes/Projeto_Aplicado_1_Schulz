@@ -9,9 +9,9 @@
 | Item | Informação |
 |---|---|
 | Nome da solução | CalibraCert Schulz |
-| Link do vídeo (YouTube, **Não Listado**) | [COLE AQUI O LINK DO YOUTUBE] — testado em janela anônima? ☐ |
+| Link do vídeo (YouTube, **Não Listado**) | https://youtu.be/BvgtBj8Ve0g — testado em janela anônima? ☑ |
 | Repositório GitHub final (AV 01 a AV 05) | https://github.com/claudia-ngomes/Projeto_Aplicado_1_Schulz |
-| Slides | `09_pitch_schulz.pdf`, com o link do vídeo no slide 1 |
+| Slides | `09_pitch_schulz.pdf`|
 
 ### Divisão de papéis (sugestão — ajustar entre o grupo)
 
