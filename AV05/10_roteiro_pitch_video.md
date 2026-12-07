@@ -1,92 +1,267 @@
-# 10_roteiro_pitch_video.md — Roteiro de Narração e Ficha de Entrega (AV 05)
+# 10_roteiro_pitch_video.md --- Roteiro de Narração e Ficha de Entrega (AV 05)
 
-**Unidade Curricular:** Projeto Aplicado I | **Empresa parceira:** Schulz S.A. | **Grupo:** 23
-**Docentes:** Prof. MSc. Hugo Menezes Barra e Prof. Rodrigo Losina
-**Prazo:** entre 30/11 e 04/12/2026
+**Unidade Curricular:** Projeto Aplicado I\
+**Empresa parceira:** Schulz S.A.\
+**Grupo:** 23\
+**Docentes:** Prof. MSc. Hugo Menezes Barra e Prof. Rodrigo Losina\
+**Prazo indicado no documento original:** 30/11 a 04/12/2026
 
 ## 1. Ficha de entrega
 
-| Item | Informação |
-|---|---|
-| Nome da solução | CalibraCert Schulz |
-| Link do vídeo (YouTube, **Não Listado**) | https://youtu.be/BvgtBj8Ve0g — testado em janela anônima? ☐ |
-| Repositório GitHub final (AV 01 a AV 05) | https://github.com/claudia-ngomes/Projeto_Aplicado_1_Schulz |
-| Slides | `09_pitch_schulz.pdf`, com o link do vídeo no slide 1 |
+  -------------------------------------------------------------------------------------------------
+  Item                                Informação
+  ----------------------------------- -------------------------------------------------------------
+  Nome da solução                     CalibraCert Schulz
 
-### Divisão de papéis
+  Link do vídeo (YouTube --- Não      https://youtu.be/BvgtBj8Ve0g
+  Listado)                            
 
-O roteiro do professor permite que a equipe escolha representantes para apresentar o pitch. Neste vídeo, as apresentadoras são Claudia e Marina.
+  Repositório GitHub final (AV 01 a   https://github.com/claudia-ngomes/Projeto_Aplicado_1_Schulz
+  AV 05)                              
 
-| Integrante | Papel no pitch e no vídeo |
-|---|---|
-| Claudia Nogueira Gomes | Apresentadora: demonstração ao vivo do executável (abrir o programa, importar as planilhas, mostrar os dados no banco SQLite e emitir os certificados APROVADO e REPROVADO) e apresentação do repositório no GitHub |
-| Marina Ramos Costa | Apresentadora: abertura e problema (slides 1 a 3), solução e arquitetura (slides 4 a 7), ganhos e próximos passos (slides 10 e 11) e encerramento |
-| Marcos Paulo da Silva Agrello | [descrever a contribuição no projeto]. Não fala no vídeo |
-| Raiza Jacob | [descrever a contribuição no projeto]. Não fala no vídeo |
+  Apresentação                        `09_pitch_schulz.pdf`
+  -------------------------------------------------------------------------------------------------
 
----|---|
-| Claudia Nogueira Gomes | Apresentadora 3: demonstração ao vivo do executável: abrir o programa, importar as planilhas, mostrar os dados no banco SQLite e emitir os certificados APROVADO e REPROVADO |
-| Marcos Paulo da Silva Agrello | Apresentador 2: estrutura do projeto e do repositório GitHub (AV 01 a AV 05) |
-| Marina Ramos Costa | Apresentadora 1: abertura e problema (slides 1 a 3) |
-| Raiza Jacob | Apresentadora 4: solução e arquitetura (slides 4 a 7); ganhos, roadmap e encerramento comercial (slides 10 e 11) |
+**Atenção antes da entrega:** confirmar que o vídeo está publicado como
+**Não Listado**, testar o link em uma janela anônima e inserir o link do
+vídeo no slide 1 do PDF. O PDF conferido nesta revisão não exibe o link
+na capa.
 
----
+### Integrantes e participação
 
-## 2. Estrutura dos slides (11 slides)
+A apresentação em vídeo será conduzida por Claudia e Marina. Os quatro
+integrantes permanecem identificados como participantes do projeto.
 
-| Slide | Título | Conteúdo |
-|---|---|---|
-| 01 | Capa | CalibraCert Schulz, integrantes, UC, link do vídeo |
-| 02 | O problema hoje | Dados em planilhas; preenchimento manual; retrabalho; risco de erro de digitação; rastreabilidade difícil |
-| 03 | O custo da ineficiência | 600 a 700 certificados por mês; digitação manual como gargalo; rastreabilidade frágil em auditoria |
-| 04 | A solução | Planilha bruta → saneamento → banco SQLite → certificado APROVADO/REPROVADO |
-| 05 | O que muda com a automação | Antes × depois |
-| 06 | Dados confiáveis | Exemplos de higienização: datas inválidas, números em texto, grafias de técnico, modelos vazios, abas com erro de fórmula |
-| 07 | Estrutura tecnológica | Python, POO, SQLite relacional, regra de validação metrológica, interface gráfica, executável Windows |
-| 08 | A solução em funcionamento | Prints reais da interface do executável |
-| 09 | Resultados comprovados | Certificado APROVADO (703.1300, 14 aprovadas) e REPROVADO (703.1208, 8 aprovadas e 6 reprovadas) |
-| 10 | Ganhos com a automação | Comparativo antes × depois: agilidade, menos tarefas repetitivas, menos retrabalho, dados centralizados, resultados padronizados |
-| 11 | Roadmap e encerramento | ERP/MES, assinatura digital, incerteza expandida, leitura do Calypso, geração direta de PDF (pedido da Schulz), validação da regra com a Schulz |
+  -----------------------------------------------------------------------
+  Integrante                          Participação
+  ----------------------------------- -----------------------------------
+  Claudia Nogueira Gomes              Apresentadora. Conduz a
+                                      demonstração do executável,
+                                      incluindo importação das planilhas,
+                                      visualização dos registros no
+                                      SQLite e emissão dos resultados
+                                      APROVADO e REPROVADO. Também
+                                      apresenta o repositório GitHub.
 
----
+  Marina Ramos Costa                  Apresentadora. Faz a abertura,
+                                      apresenta o problema, a solução, a
+                                      arquitetura, os ganhos, os próximos
+                                      passos e o encerramento.
 
-## 3. Roteiro do vídeo (5 a 10 minutos)
+  Marcos Paulo da Silva Agrello       Integrante da equipe do projeto.
+                                      Não participa da narração do vídeo.
 
-| Parte | Quem | Cena e fala resumida |
-|---|---|---|
-| 1 | Marina | Abertura: apresentar a equipe, a Schulz e o problema. O Laboratório de Metrologia emite 600 a 700 certificados por mês, e o principal gargalo é a digitação manual de dados que o software da máquina não entrega. (slides 1 a 3) |
-| 2 | Marina | Solução e arquitetura em linguagem de negócio e de engenharia: fluxo planilha → saneamento → SQLite → certificado; regra "limite inferior ≤ obtido ≤ limite superior". (slides 4 a 7) |
-| 3 | Claudia | Abrir `Schulz_Calibracao.exe` com dois cliques, sem terminal nem IDE. |
-| 4 | Claudia | Importar `03_Registro_sujo_703.1305.xlsx` e `04_Modelo_vazio.xlsx`, mostrar os avisos do saneamento e os dados limpos no banco `schulz_mvp.db`. |
-| 5 | Claudia | Importar `02_Registro_703.1300_aprovado.xlsx` e **emitir o certificado APROVADO** (14 aprovadas). |
-| 6 | Claudia | Importar `01_Registro_703.1208_reprovado.xlsx` e **emitir o certificado REPROVADO**: 8 aprovadas e 6 reprovadas; explicar as posições fora da faixa. |
-| 7 | Claudia | Estrutura do projeto e repositório no GitHub (pastas AV01 a AV05 e README). |
-| 8 | Marina | Ganhos (slide 10), próximos passos (slide 11), agradecimento e encerramento. |
+  Raiza Jacob                         Integrante da equipe do projeto.
+                                      Não participa da narração do vídeo.
+  -----------------------------------------------------------------------
 
-### Checklist de gravação
-- ☐ Apagar o `schulz_mvp.db` ao lado do `.exe`, para a demonstração começar do zero.
-- ☐ Planilhas de teste à mão (pasta `planilhas_teste`).
-- ☐ Áudio limpo e fonte grande, legível no vídeo.
-- ☐ Ensaiar uma vez antes de gravar.
-- ☐ Publicar em **Não Listado** (nunca Privado).
-- ☐ Testar o link em janela anônima.
-- ☐ Colocar o link no slide 1 e na ficha acima.
+> A descrição acima registra a participação no pitch e no vídeo. Caso o
+> grupo queira detalhar contribuições individuais de desenvolvimento,
+> deve acrescentá-las somente após confirmar a divisão real de tarefas
+> entre os integrantes.
 
----
+------------------------------------------------------------------------
 
-## 4. Ganhos operacionais (como declarar, sem inventar números)
+## 2. Estrutura da apresentação (11 slides)
 
-A Schulz informou o volume, de 600 a 700 calibrações por mês, e que o principal problema é o tempo de emissão, causado pelo preenchimento manual de dados que não vêm do arquivo da máquina (data, número de série, fabricante, cliente). **Não foi informado o tempo gasto por certificado**, então o pitch **não apresenta número de horas economizadas**.
+  -----------------------------------------------------------------------
+  Slide                   Título                  Conteúdo
+  ----------------------- ----------------------- -----------------------
+  01                      Capa                    CalibraCert Schulz,
+                                                  integrantes, unidade
+                                                  curricular, empresa
+                                                  parceira e link do
+                                                  vídeo.
 
-O que o pitch afirma, com base nos testes:
-- Importação e emissão feitas pelo sistema a partir de um único passo do técnico (pedido da Schulz).
-- Padronização: datas inválidas viram nulo, números em texto são convertidos, grafias de técnico são unificadas.
-- Rastreabilidade: dados em banco relacional e registro de cada importação (`log_ingestao`).
-- Ganho de tempo: **estimativa a validar com a Schulz.**
+  02                      O problema hoje         Informações
+                                                  distribuídas em
+                                                  planilhas,
+                                                  preenchimento manual,
+                                                  retrabalho,
+                                                  possibilidade de erros
+                                                  de digitação e
+                                                  dificuldade de
+                                                  rastreabilidade.
 
----
+  03                      O impacto do processo   Volume informado de 600
+                          manual                  a 700 certificados por
+                                                  mês e os desafios de
+                                                  tempo, consistência e
+                                                  rastreabilidade.
 
-## 5. Checklist de submissão (ZIP no AVA, até 20 MB)
-- ☐ `09_pitch_schulz.pdf`
-- ☐ Este documento, com o link do YouTube (**Não Listado**) e o link do GitHub final
-- ☐ GitHub com AV 01 a AV 05 e `README.md` atualizado
+  04                      A solução               Fluxo: planilha Excel →
+                                                  saneamento → banco
+                                                  SQLite → emissão do
+                                                  resultado APROVADO ou
+                                                  REPROVADO.
+
+  05                      O que muda com a        Comparação entre o
+                          automação               processo anterior e o
+                                                  processo proposto.
+
+  06                      Dados confiáveis        Exemplos de tratamento
+                                                  de dados: datas
+                                                  inválidas, números
+                                                  armazenados como texto,
+                                                  grafias diferentes para
+                                                  técnicos,
+                                                  planilhas-modelo vazias
+                                                  e abas com erros de
+                                                  fórmula.
+
+  07                      Estrutura tecnológica   Python, Programação
+                                                  Orientada a Objetos,
+                                                  SQLite, regras de
+                                                  validação metrológica,
+                                                  interface gráfica e
+                                                  executável Windows.
+
+  08                      A solução em            Capturas reais da
+                          funcionamento           interface do executável
+                                                  durante a importação e
+                                                  a emissão.
+
+  09                      Resultados dos testes   Cenário APROVADO:
+                                                  instrumento 703.1300,
+                                                  com 14 medições
+                                                  aprovadas. Cenário
+                                                  REPROVADO: instrumento
+                                                  703.1208, com 8
+                                                  medições aprovadas e 6
+                                                  reprovadas.
+
+  10                      Ganhos com a automação  Agilidade, redução de
+                                                  tarefas repetitivas e
+                                                  retrabalho,
+                                                  centralização dos dados
+                                                  e padronização dos
+                                                  resultados.
+
+  11                      Próximos passos e       Integração ERP/MES,
+                          encerramento            cálculo de incerteza
+                                                  expandida, leitura da
+                                                  exportação do Calypso,
+                                                  validação da regra com
+                                                  a Schulz, assinatura
+                                                  digital, geração direta
+                                                  de PDF e adaptação ao
+                                                  ambiente da empresa.
+  -----------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+## 3. Roteiro do vídeo (duração prevista: 5 a 10 minutos)
+
+  ----------------------------------------------------------------------------------------
+  Parte                   Responsável             Cena e fala
+  ----------------------- ----------------------- ----------------------------------------
+  1 --- Abertura e        Marina                  Apresentar a equipe, a Schulz e o
+  problema                                        contexto do Laboratório de Metrologia.
+                                                  Explicar que são emitidos cerca de 600 a
+                                                  700 certificados por mês e que o
+                                                  preenchimento manual de informações
+                                                  representa um gargalo. (Slides 1 a 3)
+
+  2 --- Solução e         Marina                  Explicar o fluxo de importação da
+  arquitetura                                     planilha, saneamento dos dados,
+                                                  armazenamento no SQLite e emissão do
+                                                  resultado. Apresentar a regra
+                                                  implementada: limite inferior ≤ valor
+                                                  obtido ≤ limite superior. Ressaltar que
+                                                  a regra de aprovação ainda precisa ser
+                                                  validada com a Schulz. (Slides 4 a 7)
+
+  3 --- Abertura do       Claudia                 Abrir o executável
+  sistema                                         `Schulz_Calibracao.exe` com duplo clique
+                                                  e apresentar a interface.
+
+  4 --- Importação e      Claudia                 Importar
+  saneamento                                      `03_Registro_sujo_703.1305.xlsx` e
+                                                  `04_Modelo_vazio.xlsx`. Mostrar os
+                                                  avisos apresentados pelo sistema e,
+                                                  quando disponível na demonstração, os
+                                                  registros gravados no banco
+                                                  `schulz_mvp.db`.
+
+  5 --- Cenário APROVADO  Claudia                 Importar
+                                                  `02_Registro_703.1300_aprovado.xlsx`,
+                                                  emitir o certificado e mostrar o
+                                                  resultado com 14 medições aprovadas.
+
+  6 --- Cenário REPROVADO Claudia                 Importar
+                                                  `01_Registro_703.1208_reprovado.xlsx`,
+                                                  emitir o certificado e mostrar o
+                                                  resultado com 8 medições aprovadas e 6
+                                                  reprovadas. Explicar que o resultado
+                                                  final é REPROVADO porque nem todas as
+                                                  medições ficaram dentro dos limites.
+
+  7 --- Repositório       Claudia                 Mostrar a organização do GitHub, com as
+                                                  pastas AV01 a AV05 e o README.
+
+  8 --- Ganhos e          Marina                  Apresentar os ganhos demonstrados nos
+  encerramento                                    testes, os próximos passos e agradecer à
+                                                  Schulz, à UniSENAI e aos envolvidos no
+                                                  projeto. (Slides 10 e 11)
+  ----------------------------------------------------------------------------------------
+
+**Observação para a gravação:** a demonstração deve refletir o
+comportamento real do executável. Não afirmar que uma etapa foi
+realizada se ela não aparecer ou não puder ser comprovada durante o
+vídeo.
+
+------------------------------------------------------------------------
+
+## 4. Ganhos operacionais e limites do que foi medido
+
+A informação recebida da Schulz é de aproximadamente **600 a 700
+certificados por mês** e de que o tempo de emissão é um ponto importante
+do processo, em razão do preenchimento manual de informações que não são
+fornecidas pelo arquivo da máquina.
+
+Não foi informado o tempo médio gasto por certificado antes da solução.
+Portanto, este pitch não apresenta uma quantidade de horas economizadas
+nem um percentual de ganho de produtividade.
+
+Nos testes apresentados, o sistema demonstrou: - Importação de planilhas
+e tratamento de inconsistências previstas no MVP. - Padronização de
+dados, incluindo tratamento de datas, conversão de valores numéricos e
+harmonização de identificação de técnicos. - Armazenamento estruturado
+em banco SQLite e registro das importações. - Emissão de resultados
+APROVADO e REPROVADO conforme a regra implementada.
+
+A economia de tempo é um **ganho esperado, ainda a medir e validar com a
+Schulz**. A regra metrológica de aprovação também deve ser validada pela
+empresa antes de uso operacional.
+
+------------------------------------------------------------------------
+
+## 5. Checklist de gravação e submissão
+
+### Antes de gravar
+
+-   [ ] Confirmar que o executável abre corretamente no computador usado
+    na gravação.
+-   [ ] Separar as planilhas de teste mencionadas no roteiro.
+-   [ ] Conferir se o banco de demonstração está no estado desejado.
+-   [ ] **Não apagar o banco de dados sem fazer backup e confirmar que
+    se trata apenas da cópia de demonstração.**
+-   [ ] Testar previamente os cenários APROVADO e REPROVADO.
+-   [ ] Verificar áudio, legibilidade da tela e duração; ensaiar uma
+    vez.
+
+### Antes de enviar
+
+-   [ ] Publicar o vídeo no YouTube como **Não Listado**.
+-   [ ] Testar o link em janela anônima.
+-   [ ] Inserir o link do vídeo no slide 1 do PDF.
+-   [ ] Conferir se o link do GitHub está correto e acessível.
+-   [ ] Incluir no ZIP do AVA o PDF dos slides e este roteiro/ficha de
+    entrega, conforme o roteiro da AV 05.
+-   [ ] Conferir o limite de tamanho do arquivo ZIP indicado pelo AVA.
+
+## 6. Links
+
+-   **Vídeo:** https://youtu.be/BvgtBj8Ve0g
+-   **GitHub:**
+    https://github.com/claudia-ngomes/Projeto_Aplicado_1_Schulz
